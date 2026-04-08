@@ -1,0 +1,11 @@
+.trb-container {
+    max-width: 1000px;
+    /* Sabit 1000px yox, maksimum 1000px */
+    width: 100%;
+    /* Kiçik ekranlarda tam eni tutsun */
+    margin: 0 auto
+}
+#topnav a:hover{
+    color: red;
+
+}
